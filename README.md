@@ -94,7 +94,7 @@ Currently `gpt-3.5-turbo`. The two generation functions are isolated in
   for other fields.
 - Output is plain text, so resume formatting is lost; the result is meant to be
   pasted into an existing document.
-- Tests cover `calculate_match_score` and mock the OpenAI client for the generation functions (`pytest tests`); nothing exercises the real API or the Streamlit UI. Two known match-score bugs, such as keywords matching inside longer words, are recorded as expected failures.
+- Tests cover `calculate_match_score` and mock the OpenAI client for the generation functions (`pytest tests`); nothing exercises the real API or the Streamlit UI. One known match-score bug (keywords match inside longer words, e.g. "git" in "digital") is recorded as two expected-failure tests.
 - Errors from the API are returned as strings prefixed with `Error:` and shown in the
   UI rather than raised.
 
