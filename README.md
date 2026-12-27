@@ -7,8 +7,16 @@ both to an `output/` folder.
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-red) ![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![License](https://img.shields.io/badge/License-MIT-green)
 
-> Add a screenshot of the running app here once you have one — it is the fastest way
-> to show what the tool does.
+![Job Co-pilot input screen: resume upload and paste box on the left, job description and Generate button on the right](docs/app-input.png)
+
+*The input screen. Resume on the left, job description in the middle, results appear on the right after "Generate".*
+
+<details>
+<summary>In-app instructions panel</summary>
+
+![The "How to use this app" panel, including the reminder to review the AI's work before submitting](docs/app-how-to-use.png)
+
+</details>
 
 ## What it does
 
